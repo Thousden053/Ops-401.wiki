@@ -1,7 +1,7 @@
 # **Strategic Policy Development**
 
 + **Relevance**
-    + 
+    + SOC2 is a widely known standard the companies should be compliant with in order to prove their quality to users.
 
 ## [The Ultimate Guide to SOC 2 Compliance](https://www.vendr.com/blog/soc-2-compliance-guide)
 
