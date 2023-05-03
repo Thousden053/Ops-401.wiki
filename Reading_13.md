@@ -9,9 +9,9 @@
 
         + "To avoid state or institutional browsing restrictions...organizations use firewalls to give their users access to a limited version of the Internet. A forward proxy can be used to get around these restrictions"
 
-        +"To block access to certain content"
+        + "To block access to certain content"
 
-        +"To protect their identity online" 
+        + "To protect their identity online" 
 
     + **Explain the differences between a forward and a reverse proxy?**
         + Proxy is in front of clients where as reverse proxy is on the server side intercepting the requests from clients then passing them to the origin server.
